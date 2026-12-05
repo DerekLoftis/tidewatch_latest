@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Tidewatch Charts Station Map</title>
+<!--
+  Tidewatch Charts station map with a custom popup (Derek, 2026-12-05).
+  It draws the ArcGIS Online web map "Tidewatch Charts Map For Main Page" (its layers, VIMS pins and
+  labels stay as they are set in ArcGIS) and replaces ArcGIS's popup with its own: a dark blue title bar
+  with the Tidewatch Charts logo beside the maximize and close buttons, the station name, a preview of
+  the station's f36 MLLW chart that opens the station's VIMS Tidewatch page, and who operates the gauge.
+  URL options: ?station=SWPT opens that station's popup; ?webmap=<item id> uses another web map;
+  ?extent=xmin,ymin,xmax,ymax (longitude/latitude) starts on that box.
+-->
+<link rel="stylesheet" href="https://js.arcgis.com/4.31/esri/themes/light/main.css">
+<style>
+  html, body, #view { margin: 0; padding: 0; width: 100%; height: 100%; font-family: "Avenir Next", "Segoe UI", Arial, sans-serif; }
+  #tw-pop { position: absolute; z-index: 20; width: 320px; display: none; background: #fff;
+            border-radius: 6px; box-shadow: 0 4px 18px rgba(0,0,0,.28); overflow: visible; }
+  #tw-pop.max { width: min(640px, calc(100vw - 30px)); }
+  #tw-pop .bar { background: #0b2545; border-radius: 6px 6px 0 0; height: 48px; display: flex;
+                 align-items: center; padding: 0 6px 0 10px; }
+  #tw-pop .bar img { height: 34px; width: auto; display: block; border-radius: 3px; }
+  #tw-pop .bar .sp { flex: 1; }
+  #tw-pop .bar button { background: none; border: 0; color: #fff; width: 32px; height: 32px; cursor: pointer;
+                        border-radius: 4px; display: flex; align-items: center; justify-content: center; padding: 0; }
+  #tw-pop .bar button:hover, #tw-pop .bar button:focus-visible { background: rgba(255,255,255,.16); outline: none; }
+  #tw-pop .bar svg { width: 16px; height: 16px; stroke: #fff; fill: none; stroke-width: 1.6; }
+  #tw-pop .body { padding: 10px 14px 12px; color: #333; font-size: 14px; line-height: 1.4; }
+  #tw-pop .name { font-size: 16px; font-weight: bold; color: #222; margin: 0 0 8px; white-space: nowrap; overflow: hidden; }
+  #tw-pop .chart { display: block; }
+  #tw-pop .chart img { width: 100%; height: auto; display: block; border: 1px solid #e0e0e0; border-radius: 4px; }
+  #tw-pop .chart:hover img, #tw-pop .chart:focus-visible img { border-color: #0079c1; }
+  #tw-pop .nochart { color: #0079c1; text-decoration: none; }
+  #tw-pop .meta { margin-top: 8px; color: #555; }
+  #tw-pop .meta i { font-style: italic; }
+  #tw-pop a { color: #0079c1; text-decoration: none; }
+  #tw-pop a:hover { text-decoration: underline; }
+  #tw-pop .tip { position: absolute; width: 14px; height: 14px; background: #fff; transform: rotate(45deg);
+                 box-shadow: 3px 3px 6px rgba(0,0,0,.12); }
+  #tw-pop.below .tip { background: #0b2545; box-shadow: none; }
+  /* Narrow screens: the popup docks to the bottom of the map */
+  #tw-pop.dock { left: 8px !important; right: 8px; bottom: 8px; top: auto !important; width: auto; }
+  #tw-pop.dock .tip { display: none; }
+</style>
+<script src="https://js.arcgis.com/4.31/"></script>
+</head>
+<body>
+<div id="view"></div>
+<div id="tw-pop" role="dialog" aria-label="Tidewatch station">
+  <div class="tip"></div>
+  <div class="bar">
+    <img src="tidewatch_charts_logo.png" alt="Tidewatch Charts">
+    <span class="sp"></span>
+    <button type="button" class="max" title="Maximize" aria-label="Maximize">
+      <svg viewBox="0 0 16 16"><rect x="2.5" y="3.5" width="11" height="9"/><line x1="2.5" y1="6" x2="13.5" y2="6"/></svg>
+    </button>
+    <button type="button" class="close" title="Close" aria-label="Close">
+      <svg viewBox="0 0 16 16"><line x1="3.5" y1="3.5" x2="12.5" y2="12.5"/><line x1="12.5" y1="3.5" x2="3.5" y2="12.5"/></svg>
+    </button>
+  </div>
+  <div class="body"></div>
+</div>
+<script>
+require(["esri/WebMap", "esri/views/MapView", "esri/geometry/Extent", "esri/config"],
+function (WebMap, MapView, Extent, esriConfig) {
+  esriConfig.portalUrl = "https://vims-wm.maps.arcgis.com";
+  var q = new URLSearchParams(location.search);
+  var WEBMAP = q.get("webmap") || "dd34e6da62bd48a4b65e32896b4531d3";
+  // Where the chart previews live (built by thumbs.py on every Tidewatch Latest build)
+  var THUMBS = "https://derekloftis.github.io/tidewatch_latest/thumbs/";
+  // "Operated by" name and link per station (Derek, 2026-12-05): GreenStream sensors (HRPDC, Newport News,
+  // Virginia Beach, the Mathews County StormSense sensors, CNRC) link their page on VDEM's Virginia Flood
+  // Monitoring System (VFMS); CRAM and PRLL their GreenStream dashboard page (the city and HRPDC sensors are
+  // not on the public dashboard.greenstream.cloud); BRDH and VIMS the StormSense page; gauges without NWPS their USGS or NWS page.
+  // Every other station shows the layer's Operator and links its NWPS page.
+  var STORMSENSE = "https://www.vims.edu/people/loftis_jd/StormSense/";
+  var OPERATOR_OF = {
+    "TPLD": [ "Mathews Co. (StormSense)", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20East%20River%20at%20Town%20Point%20Landing" ],
+    "WHLH": [ "Mathews Co. (StormSense)", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Winter%20Harbor%20Landing%20at%20Potato%20Neck" ],
+    "RPLP": [ "Mathews Co. (StormSense)", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Piankatank%20River%20at%20Roane%20Point%20Landing" ],
+    "HHMH": [ "Mathews Co. (StormSense)", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Horn%20Harbor%20Marina" ],
+    "CNRC": [ "CNRC (StormSense)", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Accokeek%20Creek%20at%20Crow%27s%20Nest%20Research%20Center" ],
+    "BRDH": [ "VIMS (StormSense)", "https://www.vims.edu/people/loftis_jd/StormSense/" ],
+    "VIMS": [ "VIMS (StormSense)", "https://www.vims.edu/people/loftis_jd/StormSense/" ],
+    "HRBT": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Bay%20Tree%20Creek%20at%20Bay%20Tree%20Road" ],
+    "HRCS": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Chisman%20Creek%20at%20Seaford%20Rd" ],
+    "HRDP": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Drum%20Point%20Creek%20at%20Taylor%20Rd" ],
+    "HRBB": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Elizabeth%20River%20at%20Bainbridge%20Blvd" ],
+    "HRBF": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Elizabeth%20River%20at%20Battlefield%20Blvd" ],
+    "HRLY": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Lyons%20Creek%20at%20Hunts%20Neck%20Rd" ],
+    "HRNW": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20NW%20Branch%20Back%20River%20at%20Little%20Florida%20Rd" ],
+    "HREC": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Easton%20Cove%20at%20Poquoson%20Ave" ],
+    "HRSP": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Salt%20Ponds%20at%20Old%20Buckroe%20Rd" ],
+    "HRWC": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Wallace%20Creek%20at%20Beach%20Rd" ],
+    "HRSW": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Southwest%20Branch%20Back%20River%20at%20Charlton%20Dr" ],
+    "RESV": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Jones%20Creek%20at%20Rescue%20Rd" ],
+    "RGIV": [ "HRPDC", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Ragged%20Island%20Creek%20at%20US%2017" ],
+    "NPHP": [ "Newport News", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20James%20River%20at%20Hilton%20Fishing%20Pier" ],
+    "NPLC": [ "Newport News", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Lucas%20Creek%20at%20Lucas%20Creek%20Rd" ],
+    "NPSC": [ "Newport News", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Salters%20Creek%20at%2016th%20St" ],
+    "NPSK": [ "Newport News", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Skiffe%27s%20Creek%20Dam" ],
+    "NPSR": [ "Newport News", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Stoney%20Run%20at%20Beechmont%20Dr" ],
+    "VALI": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Atlantic%20Ocean%20at%20Little%20Island%20Pier" ],
+    "VACL": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Crystal%20Lake" ],
+    "VALR": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Laskin%20Rd" ],
+    "VACB": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20London%20Bridge%20Creek%20at%20Cox%E2%80%99s%20Bridge" ],
+    "VALM": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Long%20Creek%20at%20Lynnhaven%20Marine" ],
+    "VAPH": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Pleasure%20House%20Creek%20at%20Shore%20Drive" ],
+    "VASP": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Western%20Branch%20Lynnhaven%20River%20at%20Saw%20Pen%20Point" ],
+    "VAWC": [ "Virginia Beach", "https://vdem.greenstream.io/detail?sensorCategory=stage&sensorType=stage&location=SITE%3A%20Wolfsnare%20Creek" ],
+    "CRAM": [ "StormSense", "https://dashboard.greenstream.cloud/Detail?id=SITE#2d4b9e98-b49a-4785-9762-e06698a64abc" ],
+    "PRLL": [ "StormSense", "https://dashboard.greenstream.cloud/Detail?id=SITE#d3906d8a-46a1-423b-8e12-dc37022b8cef" ],
+    "BCMV": [ "USGS", "https://waterdata.usgs.gov/monitoring-location/02042928/" ],
+    "BMCV": [ "USGS", "https://waterdata.usgs.gov/monitoring-location/0204288539/" ],
+    "NCSV": [ "USGS", "https://water.noaa.gov/gauges/NSWV2" ],
+    "EREV": [ "USGS", "https://water.noaa.gov/gauges/EBRV2" ]
+  };
+  // Chart files published under another id (none since LTCV-X is published under its own name)
+  var FILE_ID = {};
+
+  var map = new WebMap({ portalItem: { id: WEBMAP } });
+  var view = new MapView({ container: "view", map: map, popupEnabled: false,
+                           constraints: { snapToZoom: false } });
+  var pop = document.getElementById("tw-pop"), body = pop.querySelector(".body"),
+      tip = pop.querySelector(".tip");
+  var current = null, layer = null;
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
+  function operatorOf(a) {
+    var o = OPERATOR_OF[a.Tidew_ID];
+    if (o) return o;
+    return [a.Operator || "", safeUrl((a.NWPS_URL || "").trim()) || STORMSENSE];
+  }
+  // Station name in one line: shrink the type until it fits the popup's width
+  function fitName() {
+    var n = body.querySelector(".name");
+    if (!n) return;
+    var size = 16;
+    n.style.fontSize = size + "px";
+    while (n.scrollWidth > n.clientWidth && size > 10) { size -= 0.5; n.style.fontSize = size + "px"; }
+  }
+
+  function fill(a) {
+    var id = a.Tidew_ID || "", page = safeUrl(a.Tidew_URL);
+    var thumb = THUMBS + encodeURIComponent(FILE_ID[id] || id) + "_f36_MLLW.png";
+    var old = /\.png$/i.test(a.Tide3dPNG || "") ? safeUrl(a.Tide3dPNG) : "";
+    var name = esc(id) + ": " + esc(a.StnName || "");
+    var h = '<div class="name">' + name + "</div>";
+    h += '<a class="chart" href="' + esc(page) + '" target="_blank" rel="noopener" ' +
+         'title="Open the ' + esc(id) + ' Tidewatch forecast page">' +
+         '<img alt="Latest ' + esc(id) + ' Tidewatch 36-hour forecast chart (MLLW); opens the station\'s Tidewatch page" ' +
+         'src="' + esc(thumb) + '" data-old="' + esc(old) + '"></a>';
+    var meta = [];
+    if (a.WaterBody) meta.push("<i>Predicting storm tides in the " + esc(a.WaterBody) + "</i>");
+    var op = operatorOf(a);
+    if (op[0]) meta.push("Operated by " + '<a href="' + esc(op[1]) + '" target="_blank" rel="noopener">' +
+                         esc(op[0]) + "</a>");
+    if (meta.length) h += '<div class="meta">' + meta.join("<br>") + "</div>";
+    body.innerHTML = h;
+    var img = body.querySelector(".chart img");
+    img.addEventListener("load", place);
+    img.addEventListener("error", function () {
+      // No GitHub preview yet: web4's 3-day chart, else a plain link
+      if (img.dataset.old && img.src !== img.dataset.old) { img.src = img.dataset.old; return; }
+      var a2 = body.querySelector(".chart");
+      a2.className = "nochart";
+      a2.textContent = "Access VIMS Tidewatch Forecast";
+      place();
+    });
+  }
+
+  function place() {
+    if (!current) return;
+    var narrow = view.width < 560 || view.height < 420;
+    if (pop.classList.contains("dock") !== narrow) { pop.classList.toggle("dock", narrow); fitName(); }
+    if (narrow) return;
+    var p = view.toScreen(current.geometry);
+    if (!p) return;
+    var w = pop.offsetWidth, h = pop.offsetHeight, gap = 16;
+    var below = p.y - h - gap < 4;               // not enough room above: open below the pin
+    var left = Math.max(6, Math.min(view.width - w - 6, p.x - w / 2));
+    var top = below ? p.y + gap : p.y - h - gap;
+    pop.classList.toggle("below", below);
+    pop.style.left = left + "px";
+    pop.style.top = top + "px";
+    tip.style.left = Math.max(10, Math.min(w - 24, p.x - left - 7)) + "px";
+    tip.style.top = below ? "-7px" : (h - 7) + "px";
+  }
+
+  function open(g) {
+    current = g;
+    fill(g.attributes);
+    pop.style.display = "block";
+    fitName();
+    place();
+    pop.querySelector(".close").focus({ preventScroll: true });
+  }
+  function close() { current = null; pop.style.display = "none"; pop.classList.remove("max"); }
+
+  pop.querySelector(".close").addEventListener("click", close);
+  pop.querySelector(".max").addEventListener("click", function () {
+    var m = pop.classList.toggle("max");
+    this.title = m ? "Restore" : "Maximize";
+    this.setAttribute("aria-label", this.title);
+    fitName();
+    place();
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+
+  view.when(function () {
+    // The Tidewatch station layer: the visible layer whose fields include Tidew_ID
+    var layers = map.allLayers.filter(function (l) { return l.type === "feature" && l.visible; });
+    return Promise.all(layers.map(function (l) { return l.load(); }).toArray()).then(function () {
+      layer = layers.find(function (l) { return l.fields.some(function (f) { return f.name === "Tidew_ID"; }); });
+      if (!layer) return;
+      layer.outFields = ["*"];
+      var ext = (q.get("extent") || "").split(",").map(Number);
+      if (ext.length === 4 && ext.every(isFinite))
+        view.goTo(new Extent({ xmin: ext[0], ymin: ext[1], xmax: ext[2], ymax: ext[3],
+                               spatialReference: { wkid: 4326 } }));
+      var st = (q.get("station") || "").toUpperCase().replace(/[^A-Z0-9-]/g, "");
+      if (st) {
+        layer.queryFeatures({ where: "Tidew_ID = '" + st + "'", outFields: ["*"], returnGeometry: true })
+          .then(function (r) {
+            if (!r.features.length) return;
+            var g = r.features[0];
+            view.goTo({ target: g.geometry, zoom: Math.max(view.zoom, 11) }).then(function () { open(g); });
+          });
+      }
+    });
+  });
+
+  view.on("click", function (e) {
+    view.hitTest(e, { include: layer ? [layer] : undefined }).then(function (r) {
+      var hit = r.results.find(function (x) { return x.graphic && x.graphic.layer === layer; });
+      if (hit) open(hit.graphic); else close();
+    });
+  });
+  view.watch("extent", place);
+  view.watch("size", place);
+  view.on("pointer-move", function (e) {
+    if (!layer) return;
+    view.hitTest(e, { include: [layer] }).then(function (r) {
+      view.container.style.cursor = r.results.length ? "pointer" : "";
+    });
+  });
+});
+</script>
+</body>
+</html>

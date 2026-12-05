@@ -1,0 +1,1113 @@
+{
+ "checked_utc": "2026-12-05T12:28Z",
+ "stale_after_hours": 6.0,
+ "stations": {
+  "ALEV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:12:00Z",
+   "github_folder": ""
+  },
+  "ARPV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T08:42:00Z",
+   "github_folder": ""
+  },
+  "AXTV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:48:00Z",
+   "github_folder": ""
+  },
+  "BBIV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "BISH": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": "standin"
+  },
+  "BLDM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:54:00Z",
+   "github_folder": ""
+  },
+  "BPAD": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:00:00Z",
+   "github_folder": ""
+  },
+  "BRDH": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:24:00Z",
+   "github_folder": ""
+  },
+  "CBBT": {
+   "showing": "github",
+   "reason": "web4's record for this station is stale or comes from another gauge",
+   "web4_latest_obs": "2022-05-27T00:06:00Z",
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": ""
+  },
+  "CCHV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:24:00Z",
+   "github_folder": ""
+  },
+  "CHIV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "CHVM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": ""
+  },
+  "CNRC": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:05:00Z",
+   "github_folder": ""
+  },
+  "CRSM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "DAHL": {
+   "showing": "github",
+   "reason": "web4's record for this station is stale or comes from another gauge",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": ""
+  },
+  "DPCV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:30:00Z",
+   "github_folder": ""
+  },
+  "ELGV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "EZMV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:30:00Z",
+   "github_folder": ""
+  },
+  "FEDV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "GS01": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:42:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": null,
+   "github_folder": null
+  },
+  "GS02": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:42:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": null,
+   "github_folder": null
+  },
+  "GTND": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:54:00Z",
+   "github_folder": ""
+  },
+  "HHMH": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "HPKV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": ""
+  },
+  "HPPV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "HRBB": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRBF": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRBT": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRCS": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRDP": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HREC": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRLY": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRNW": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRSP": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRSW": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "HRWC": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "IHDM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:42:00Z",
+   "github_folder": ""
+  },
+  "JLMV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "JPHV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "KIPT": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "KMNV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "LABV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "LCEV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "LENM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:42:00Z",
+   "github_folder": ""
+  },
+  "LEWI": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "LSPV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "MNPT": {
+   "showing": "github",
+   "reason": "web4's record for this station is stale or comes from another gauge",
+   "web4_latest_obs": "2022-05-27T00:06:00Z",
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": ""
+  },
+  "NPHP": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "NPLC": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "NPSC": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "NPSK": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "NPSR": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "NRSV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "NSWV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:54:00Z",
+   "github_folder": ""
+  },
+  "ONAV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "PCCV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "PRTV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "RAPV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "RDIV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "RESV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "RGIV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "RICV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:54:00Z",
+   "github_folder": ""
+  },
+  "RPLP": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "SAXV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "SGSM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:24:00Z",
+   "github_folder": ""
+  },
+  "SLIM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "SLRV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "SMSV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "SWPT": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": "standin"
+  },
+  "TPLD": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "USAR": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": "standin"
+  },
+  "USBB": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 2 hours old",
+   "web4_latest_obs": "2026-12-05T10:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin"
+  },
+  "USBC": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin"
+  },
+  "USBK": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": "standin"
+  },
+  "USBM": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin"
+  },
+  "USCB": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": "standin"
+  },
+  "USFM": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USHR": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USJT": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:00:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": "standin"
+  },
+  "USLB": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USLI": {
+   "showing": "github",
+   "reason": "web4's record for this station is stale or comes from another gauge",
+   "web4_latest_obs": "2019-11-25T18:48:00Z",
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:30:00Z",
+   "github_folder": ""
+  },
+  "USLN": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USLN-X": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:54:00Z",
+   "github_folder": ""
+  },
+  "USLR": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USMB": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:24:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin"
+  },
+  "USNC": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USNR": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USPA": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin"
+  },
+  "USPT": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USSB": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USSC": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": "standin"
+  },
+  "USSF": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin"
+  },
+  "USTC": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin"
+  },
+  "VACB": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "VACL": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "VALI": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:42:00Z",
+   "github_folder": ""
+  },
+  "VALM": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "VALR": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": ""
+  },
+  "VAPH": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "VASP": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "VAWC": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "VIMS": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:36:00Z",
+   "github_folder": ""
+  },
+  "WACH": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": "standin"
+  },
+  "WADC": {
+   "showing": "github",
+   "reason": "web4's record for this station is stale or comes from another gauge",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "WCKV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "WHLH": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:24:00Z",
+   "github_folder": ""
+  },
+  "WMPT": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": "standin"
+  },
+  "WNMV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": ""
+  },
+  "WRDV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "WRSV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "WRVV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "WSPV": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": ""
+  },
+  "YRCG": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": "standin"
+  },
+  "FTMV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USFM"
+  },
+  "JSFV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:00:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:00:00Z",
+   "github_folder": "standin",
+   "old_id": "USJT"
+  },
+  "LHNV": {
+   "showing": "github",
+   "reason": "web4's record for this station is stale or comes from another gauge",
+   "web4_latest_obs": "2019-11-25T18:48:00Z",
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:30:00Z",
+   "github_folder": "",
+   "old_id": "USLI"
+  },
+  "ELZV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USPT"
+  },
+  "NMDV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USSF"
+  },
+  "BKNV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:18:00Z",
+   "github_folder": "standin",
+   "old_id": "USBK"
+  },
+  "BLYV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin",
+   "old_id": "USBC"
+  },
+  "HMNV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USHR"
+  },
+  "LONV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USLB"
+  },
+  "LRBV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USLR"
+  },
+  "LTCV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USLN"
+  },
+  "NMCV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USNC"
+  },
+  "THAV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin",
+   "old_id": "USTC"
+  },
+  "NCSV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:36:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:12:00Z",
+   "github_folder": "standin",
+   "old_id": "USSB"
+  },
+  "BCMV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:24:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin",
+   "old_id": "USMB"
+  },
+  "BMCV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin",
+   "old_id": "USBM"
+  },
+  "EREV": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:30:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": "2026-12-05T12:06:00Z",
+   "github_folder": "standin",
+   "old_id": "USPA"
+  },
+  "CRAM": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:42:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": null,
+   "github_folder": null,
+   "old_id": "GS01"
+  },
+  "PRLL": {
+   "showing": "web4",
+   "reason": "web4's latest observation is 1 hours old",
+   "web4_latest_obs": "2026-12-05T11:42:00Z",
+   "web4_fresh": true,
+   "github_latest_obs": null,
+   "github_folder": null,
+   "old_id": "GS02"
+  },
+  "LTCV-X": {
+   "showing": "github",
+   "reason": "web4 does not publish this station",
+   "web4_latest_obs": null,
+   "web4_fresh": false,
+   "github_latest_obs": "2026-12-05T11:54:00Z",
+   "github_folder": "",
+   "old_id": "USLN-X"
+  }
+ },
+ "new_ids": {
+  "USFM": "FTMV",
+  "USJT": "JSFV",
+  "USLI": "LHNV",
+  "USPT": "ELZV",
+  "USSF": "NMDV",
+  "USBK": "BKNV",
+  "USBC": "BLYV",
+  "USHR": "HMNV",
+  "USLB": "LONV",
+  "USLR": "LRBV",
+  "USLN": "LTCV",
+  "USNC": "NMCV",
+  "USTC": "THAV",
+  "USWN": "WNMV",
+  "USSB": "NCSV",
+  "USMB": "BCMV",
+  "USBM": "BMCV",
+  "USPA": "EREV",
+  "GS01": "CRAM",
+  "GS02": "PRLL",
+  "USLN-X": "LTCV-X"
+ }
+}
