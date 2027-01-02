@@ -1,0 +1,131 @@
+station,showing,reason,web4_latest_obs_utc,github_latest_obs_utc,checked_utc
+ALEV,github,web4 does not publish this station,,2027-01-02T04:12:00Z,2027-01-02T06:26Z
+ARPV,github,web4 does not publish this station,,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+AXTV,github,web4 does not publish this station,,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+BBIV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+BISH,web4,web4's latest observation is 1 hours old,2027-01-02T05:36:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+BLDM,github,web4 does not publish this station,,2027-01-02T04:48:00Z,2027-01-02T06:26Z
+BPAD,github,web4 does not publish this station,,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+BRDH,github,web4 does not publish this station,,2027-01-02T05:24:00Z,2027-01-02T06:26Z
+CBBT,github,web4's record for this station is stale or comes from another gauge,2022-05-27T00:06:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+CCHV,github,web4 does not publish this station,,2027-01-02T05:24:00Z,2027-01-02T06:26Z
+CHIV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+CHVM,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+CNRC,github,web4 does not publish this station,,2027-01-02T06:05:00Z,2027-01-02T06:26Z
+CRSM,github,web4 does not publish this station,,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+DAHL,github,web4's record for this station is stale or comes from another gauge,2027-01-02T00:18:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+DPCV,github,web4 does not publish this station,,2027-01-02T05:30:00Z,2027-01-02T06:26Z
+ELGV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+EZMV,github,web4 does not publish this station,,2027-01-02T05:30:00Z,2027-01-02T06:26Z
+FEDV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+GS01,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+GS02,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+GTND,github,web4 does not publish this station,,2027-01-02T05:54:00Z,2027-01-02T06:26Z
+HHMH,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+HPKV,github,web4 does not publish this station,,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+HPPV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+HRBB,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+HRBF,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+HRBT,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+HRCS,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+HRDP,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+HREC,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+HRLY,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+HRNW,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+HRSP,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+HRSW,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+HRWC,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+IHDM,github,web4 does not publish this station,,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+JLMV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+JPHV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+KIPT,web4,web4's latest observation is 1 hours old,2027-01-02T05:30:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+KMNV,github,web4 does not publish this station,,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+LABV,github,web4 does not publish this station,,2027-01-02T05:48:00Z,2027-01-02T06:26Z
+LCEV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+LENM,github,web4 does not publish this station,,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+LEWI,web4,web4's latest observation is 1 hours old,2027-01-02T05:36:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+LSPV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+MNPT,github,web4's record for this station is stale or comes from another gauge,2022-05-27T00:06:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+NPHP,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+NPLC,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+NPSC,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+NPSK,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+NPSR,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+NRSV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+NSWV,github,web4 does not publish this station,,2027-01-02T05:54:00Z,2027-01-02T06:26Z
+ONAV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+PCCV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+PRTV,github,web4 does not publish this station,,2027-01-02T05:54:00Z,2027-01-02T06:26Z
+RAPV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+RDIV,github,web4 does not publish this station,,2027-01-02T06:18:00Z,2027-01-02T06:26Z
+RESV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+RGIV,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+RICV,github,web4 does not publish this station,,2027-01-02T04:54:00Z,2027-01-02T06:26Z
+RPLP,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+SAXV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+SGSM,github,web4 does not publish this station,,2027-01-02T05:24:00Z,2027-01-02T06:26Z
+SLIM,github,web4 does not publish this station,,2027-01-02T05:54:00Z,2027-01-02T06:26Z
+SLRV,github,web4 does not publish this station,,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+SMSV,github,web4 does not publish this station,,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+SWPT,web4,web4's latest observation is 1 hours old,2027-01-02T05:36:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+TPLD,github,web4 does not publish this station,,2027-01-02T06:18:00Z,2027-01-02T06:26Z
+USAR,github,web4's latest observation is 6 hours old,2027-01-02T00:00:00Z,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+USBB,web4,web4's latest observation is 6 hours old,2027-01-02T00:42:00Z,2027-01-02T04:00:00Z,2027-01-02T06:26Z
+USBC,github,web4's latest observation is 6 hours old,2027-01-02T00:00:00Z,2027-01-02T04:54:00Z,2027-01-02T06:26Z
+USBK,github,web4's latest observation is 6 hours old,2027-01-02T00:00:00Z,2027-01-02T04:36:00Z,2027-01-02T06:26Z
+USBM,web4,web4's latest observation is 6 hours old,2027-01-02T00:30:00Z,2027-01-02T04:48:00Z,2027-01-02T06:26Z
+USCB,web4,web4's latest observation is 6 hours old,2027-01-02T00:48:00Z,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+USFM,web4,web4's latest observation is 6 hours old,2027-01-02T00:48:00Z,2027-01-02T05:48:00Z,2027-01-02T06:26Z
+USHR,github,"pinned to the GitHub stand-in: web4 shows data spikes at Hampton River (HMNV) that NWPS, USGS and StormSense readings do not have",2027-01-02T00:00:00Z,2027-01-02T04:42:00Z,2027-01-02T06:26Z
+USJT,web4,web4's latest observation is 5 hours old,2027-01-02T01:00:00Z,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+USLB,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T04:30:00Z,2027-01-02T06:26Z
+USLI,github,web4's record for this station is stale or comes from another gauge,2019-11-25T18:48:00Z,2027-01-02T05:48:00Z,2027-01-02T06:26Z
+USLN,web4,web4's latest observation is 6 hours old,2027-01-02T00:54:00Z,2027-01-02T04:24:00Z,2027-01-02T06:26Z
+USLN-X,github,web4 does not publish this station,,2027-01-02T05:54:00Z,2027-01-02T06:26Z
+USLR,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T05:30:00Z,2027-01-02T06:26Z
+USMB,web4,web4's latest observation is 6 hours old,2027-01-02T00:30:00Z,2027-01-02T04:18:00Z,2027-01-02T06:26Z
+USNC,github,web4's latest observation is 6 hours old,2027-01-02T00:18:00Z,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+USNR,github,web4's latest observation is 6 hours old,2027-01-02T00:12:00Z,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+USPA,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T05:30:00Z,2027-01-02T06:26Z
+USPT,web4,web4's latest observation is 6 hours old,2027-01-02T00:48:00Z,2027-01-02T04:48:00Z,2027-01-02T06:26Z
+USSC,github,web4's latest observation is 6 hours old,2027-01-02T00:18:00Z,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+USSF,github,web4's latest observation is 6 hours old,2027-01-02T00:12:00Z,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+USTC,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T04:30:00Z,2027-01-02T06:26Z
+VACB,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+VACL,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+VALI,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+VALM,github,web4 does not publish this station,,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+VALR,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+VASP,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+VAWC,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+VIMS,github,web4 does not publish this station,,2027-01-02T05:36:00Z,2027-01-02T06:26Z
+WACH,web4,web4's latest observation is 1 hours old,2027-01-02T05:36:00Z,2027-01-02T06:18:00Z,2027-01-02T06:26Z
+WADC,github,web4's record for this station is stale or comes from another gauge,2027-01-02T00:00:00Z,2027-01-02T06:12:00Z,2027-01-02T06:26Z
+WCKV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+WHLH,github,web4 does not publish this station,,2027-01-02T06:18:00Z,2027-01-02T06:26Z
+WMPT,web4,web4's latest observation is 1 hours old,2027-01-02T05:36:00Z,2027-01-02T06:18:00Z,2027-01-02T06:26Z
+WNMV,github,web4 does not publish this station,,2027-01-02T04:48:00Z,2027-01-02T06:26Z
+WRDV,github,web4 does not publish this station,,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+WRSV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+WRVV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+WSPV,github,web4 does not publish this station,,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+YRCG,web4,web4's latest observation is 1 hours old,2027-01-02T05:36:00Z,2027-01-02T06:18:00Z,2027-01-02T06:26Z
+CRAM,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+PRLL,github,web4 does not publish this station,,2027-01-02T06:24:00Z,2027-01-02T06:26Z
+BLYV,github,web4's latest observation is 6 hours old,2027-01-02T00:00:00Z,2027-01-02T04:54:00Z,2027-01-02T06:26Z
+BKNV,github,web4's latest observation is 6 hours old,2027-01-02T00:00:00Z,2027-01-02T04:36:00Z,2027-01-02T06:26Z
+BMCV,web4,web4's latest observation is 6 hours old,2027-01-02T00:30:00Z,2027-01-02T04:48:00Z,2027-01-02T06:26Z
+FTMV,web4,web4's latest observation is 6 hours old,2027-01-02T00:48:00Z,2027-01-02T05:48:00Z,2027-01-02T06:26Z
+HMNV,github,"pinned to the GitHub stand-in: web4 shows data spikes at Hampton River (HMNV) that NWPS, USGS and StormSense readings do not have",2027-01-02T00:00:00Z,2027-01-02T04:42:00Z,2027-01-02T06:26Z
+JSFV,web4,web4's latest observation is 5 hours old,2027-01-02T01:00:00Z,2027-01-02T06:00:00Z,2027-01-02T06:26Z
+LONV,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T04:30:00Z,2027-01-02T06:26Z
+LHNV,github,web4's record for this station is stale or comes from another gauge,2019-11-25T18:48:00Z,2027-01-02T05:48:00Z,2027-01-02T06:26Z
+LTCV,web4,web4's latest observation is 6 hours old,2027-01-02T00:54:00Z,2027-01-02T04:24:00Z,2027-01-02T06:26Z
+LTCV-X,github,web4 does not publish this station,,2027-01-02T05:54:00Z,2027-01-02T06:26Z
+LRBV,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T05:30:00Z,2027-01-02T06:26Z
+BCMV,web4,web4's latest observation is 6 hours old,2027-01-02T00:30:00Z,2027-01-02T04:18:00Z,2027-01-02T06:26Z
+NMCV,github,web4's latest observation is 6 hours old,2027-01-02T00:18:00Z,2027-01-02T05:42:00Z,2027-01-02T06:26Z
+EREV,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T05:30:00Z,2027-01-02T06:26Z
+ELZV,web4,web4's latest observation is 6 hours old,2027-01-02T00:48:00Z,2027-01-02T04:48:00Z,2027-01-02T06:26Z
+NMDV,github,web4's latest observation is 6 hours old,2027-01-02T00:12:00Z,2027-01-02T05:00:00Z,2027-01-02T06:26Z
+THAV,web4,web4's latest observation is 6 hours old,2027-01-02T00:36:00Z,2027-01-02T04:30:00Z,2027-01-02T06:26Z
